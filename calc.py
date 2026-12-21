@@ -31,7 +31,7 @@ def calculate(a, op, b):
         result = a * b
     elif op == "/":
         if b == 0:
-            print("Error: division by zero")
+            print("Error: division by zero!")
             sys.exit(1)
         result = a / b
     else:
